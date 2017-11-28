@@ -15,5 +15,8 @@ License of this document: Public domain
 | From  | To  | Categories  | Event  |
 |---|---|---|---|
 | 2010-03  |   | Core  | FeRD founded  |
+|  2014-05-22 |   | Adoption  | 1st release of Mustangproject  |
+|  2014-06-25 |   | Adoption  | Release of Konik 0.5 |
 |  2014-06-25 |   | Core  | Release of 1.0  |
 |  2015-05-21 | 2015-05-22  | Community  | 1st developer days  |
+|  2017-07-28 |   | Adoption  | 1st release of factur-x (Python)  |
