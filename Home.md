@@ -1,1 +1,1 @@
-Welcome to the core wiki!
+Please contribute to the [timeline](ZUGFeRD-timeline)!
