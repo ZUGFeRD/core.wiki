@@ -5,7 +5,15 @@ Notable events in the evolution of the ZUGFeRD/Factur-X e-invoicing standard.
 License of this document: Public domain
 
 ## Categories
-* Core refers to e.g. releases of the standard
-* Adoption refers to e.g. a company accepting or sending ZUGFeRD or the supporter count reaching a certain level. This includes legislative adoption developments.
+* Core refers to e.g. releases of the standard, the FeRD and the APs
+* Adoption refers to e.g. a company accepting or sending ZUGFeRD or the supporter count reaching a certain level. This also includes legislative adoption developments and publication of software.
 * International refers to e.g. the franco-german cooperation
 * Community refers to community events like the annual conference, the early roadshow or the developer days
+
+
+## Events
+| From  | To  | Categories  | Event  |
+|---|---|---|---|
+| 2010-03  |   | Core  | FeRD founded  |
+|  2014-06-25 |   | Core  | Release of 1.0  |
+|  2015-05-21 | 2015-05-22  | Community  | 1st developer days  |
