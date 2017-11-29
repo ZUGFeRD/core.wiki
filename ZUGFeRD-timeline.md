@@ -14,9 +14,10 @@ License of this document: Public domain
 | From  | To  | Categories  | Event  |Additional Info  |
 |---|---|---|---|---|
 | 2010-03  |   | Core  | FeRD founded  ||
+| 2013-02-05 | 2013-02-09 |  Adoption  |Release of ZUGFeRD 1.0 specification release candidate (german) on the Cebit fair|| 
 |  2014-03-03 |   | Adoption  | First release of Konik (Opensource, Java) | [Konik 0.1.0](https://github.com/konik-io/konik/tree/ff7aadeeaa6bbcb5e21de022843837c32d6d6025) |
 |  2014-05-22 |   | Adoption  | 1st release of Mustangproject (Opensource, Java)  ||
-|  2014-06-25 |   | Core  | Release of ZUGFeRD 1.0 specification (in german) ||
+|  2014-06-25 |   | Core  | Release of final ZUGFeRD 1.0 specification (in german) ||
 |  2014-09-29 |   | Core  | Release of ZUGFeRD 1.0.1 specification|more precisely: Corrigendum to 1.0|
 |  2014-12-07 |   | Adoption  | Mustangproject 1.1  ||
 |  2015-05-21 | 2015-05-22  | Community  | 1st developer days  ||
