@@ -11,11 +11,25 @@ License of this document: Public domain
 * Community refers to community events like the annual conference, the early roadshow or the developer days
 
 ## Events
-| From  | To  | Categories  | Event  |
-|---|---|---|---|
-| 2010-03  |   | Core  | FeRD founded  |
-|  2014-03-03 |   | Adoption  | Release of [Konik 0.1.0](https://github.com/konik-io/konik/tree/ff7aadeeaa6bbcb5e21de022843837c32d6d6025) |
-|  2014-05-22 |   | Adoption  | 1st release of Mustangproject  |
-|  2014-06-25 |   | Core  | Release of 1.0  |
-|  2015-05-21 | 2015-05-22  | Community  | 1st developer days  |
-|  2017-07-28 |   | Adoption  | 1st release of factur-x (Python)  |
+| From  | To  | Categories  | Event  |Additional Info  |
+|---|---|---|---|---|
+| 2010-03  |   | Core  | FeRD founded  ||
+|  2014-03-03 |   | Adoption  | First release of Konik (Opensource, Java) | [Konik 0.1.0](https://github.com/konik-io/konik/tree/ff7aadeeaa6bbcb5e21de022843837c32d6d6025) |
+|  2014-05-22 |   | Adoption  | 1st release of Mustangproject (Opensource, Java)  ||
+|  2014-06-25 |   | Core  | Release of ZUGFeRD 1.0 specification (in german) ||
+|  2014-12-07 |   | Adoption  | Mustangproject 1.1  ||
+|  2015-05-21 | 2015-05-22  | Community  | 1st developer days  ||
+|  2015-10-15 |   | Adoption  | Mustangproject 1.2  ||
+|  2016-03-15 |   | Adoption  | Mustangproject 1.3 ||
+|  2017-05-11 |   | Adoption  | Mustangproject 1.4 ||
+|  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  ||
+|  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|https://invoice.fans/en/2017/07/zugferd-2-0-factur-x-published-for-public-review/|
+|  2017-11-29 |   | Adoption  | 308 officially listed "supporters" |http://www.ferd-net.de/zugferd/unterstuetzerliste/index.html|
+|  ? |   | Core  | Release of ZUGFeRD 1.0 Release Candidate specification (in german) ||
+|  ? |   | Core  | Release of ZUGFeRD 1.0 specification (in english) ||
+|  ? | ?  | International  | First meeting with FNFE ||
+|  ? | ?  | Community  | 1st annual conference in Berlin?  ||
+|  ? | ?  | Community  | Roadshow ||
+|  ? | ?  | Adoption  | First release of the checker validator ||
+|  ? | ?  | Adoption  | First release of the GEFEG validator ||
+
