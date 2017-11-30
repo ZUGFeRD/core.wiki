@@ -28,6 +28,7 @@ License of this document: Public domain
 |  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  ||
 |  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|https://invoice.fans/en/2017/07/zugferd-2-0-factur-x-published-for-public-review/|
 |  2017-11-29 |   | Adoption  | 308 officially listed "supporters" |http://www.ferd-net.de/zugferd/unterstuetzerliste/index.html|
+|  2017-11-30 |   | Adoption  | Mustangproject 1.5 ||
 |  ? |   | Core  | Release of ZUGFeRD 1.0 Release Candidate specification (in german) ||
 |  ? |   | Core  | Release of ZUGFeRD 1.0 specification (in english) ||
 |  ? | ?  | International  | First meeting with FNFE ||
