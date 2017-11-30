@@ -23,6 +23,7 @@ License of this document: Public domain
 |  2015-05-21 | 2015-05-22  | Community  | 1st developer days  ||
 |  2015-10-15 |   | Adoption  | Mustangproject 1.2  ||
 |  2016-03-15 |   | Adoption  | Mustangproject 1.3 ||
+|  2016-03 |   | Adoption  | List of supporters is counting 160 supporters from 7 countries ||
 |  2017-05-11 |   | Adoption  | Mustangproject 1.4 ||
 |  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  ||
 |  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|https://invoice.fans/en/2017/07/zugferd-2-0-factur-x-published-for-public-review/|
