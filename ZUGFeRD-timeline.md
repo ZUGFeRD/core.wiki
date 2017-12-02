@@ -21,18 +21,23 @@ License of this document: Public domain
 |  2014-09-29 |   | Core  | Release of ZUGFeRD 1.0.1 specification|more precisely: Corrigendum to 1.0|
 |  2014-12-07 |   | Adoption  | Mustangproject 1.1  ||
 |  2015-05-21 | 2015-05-22  | Community  | 1st developer days  ||
+|  2015-11-05 | 2015-11-05  | Community  | 3rd? Developer days  ||
+|  2016-11-24 | 2016-11-25  | Community  | Developer days  ||
 |  2015-10-15 |   | Adoption  | Mustangproject 1.2  ||
 |  2016-03-15 |   | Adoption  | Mustangproject 1.3 ||
 |  2016-03 |   | Adoption  | List of supporters is counting 160 supporters from 7 countries ||
 |  2017-05-11 |   | Adoption  | Mustangproject 1.4 ||
 |  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  ||
 |  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|https://invoice.fans/en/2017/07/zugferd-2-0-factur-x-published-for-public-review/|
+|  2016-06-205 |   | Adoption  | 199 officially listed "supporters" |http://www.ferd-net.de/zugferd/unterstuetzerliste/index.html|
 |  2017-11-29 |   | Adoption  | 308 officially listed "supporters" |http://www.ferd-net.de/zugferd/unterstuetzerliste/index.html|
 |  2017-11-30 |   | Adoption  | Mustangproject 1.5 ||
 |  ? |   | Core  | Release of ZUGFeRD 1.0 Release Candidate specification (in german) ||
-|  ? |   | Core  | Release of ZUGFeRD 1.0 specification (in english) ||
+|  2015-01-19 |   | Core  | Release of ZUGFeRD 1.0 specification (in english) ||
 |  ? | ?  | International  | First meeting with FNFE ||
-|  ? | ?  | Community  | 1st annual conference in Berlin?  ||
+|  2014-09-11 |   | Community  | 1st annual conference in Berlin  ||
+|  2016-09-08 |   | Community  | 3rd annual conference in Berlin  ||
+|  2015-12-02 |   | Community  | ZUGFeRD is awarded OSBAR at the Open! conference in Stuttgart ||
 |  ? | ?  | Community  | Roadshow ||
 |  ? | ?  | Adoption  | First release of the checker validator ||
 |  ? | ?  | Adoption  | First release of the GEFEG validator ||
