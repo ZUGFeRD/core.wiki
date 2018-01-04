@@ -34,7 +34,7 @@ License of this document: Public domain
 |  2016-09-08 |   | Community  | 3rd annual FeRD conference in Berlin  ||
 |  2017-05-10 |   | Competition  | Release of XRechnung 1.0 |(Spezifikation)[https://www.xoev.de/die_standards/xrechnung/xrechnung_versionen/xrechnung_version_1_0-14771]|
 |  2017-05-11 |   | Adoption  | Mustangproject 1.4 ||
-|  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  ||
+|  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  | http://www.akretion.com/blog/akretion-publishes-opensource-factur-x-python-lib |
 |  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|https://invoice.fans/en/2017/07/zugferd-2-0-factur-x-published-for-public-review/|
 |  2017-09-06 | 2017-11-27  | Adoption  | Announcement "E-Rechnungsverordnung" |  (https://www.bmi.bund.de/SharedDocs/Downloads/DE/Gesetzestexte/e-rechnungs-verordnung.pdf) |
 | 2017-11-27  | 2018-11-27  | Adoption  | E-Rechnungsverordnung Phase 1: electronic  invoices to be accepted by german authorities |  |
