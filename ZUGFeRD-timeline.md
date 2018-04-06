@@ -19,6 +19,7 @@ License of this document: Public domain
 |  2014-03-03 |   | Adoption  | First release of Konik (Opensource, Java) | [Konik 0.1.0](https://github.com/konik-io/konik/tree/ff7aadeeaa6bbcb5e21de022843837c32d6d6025) |
 |  2014-05-22 |   | Adoption  | 1st release of Mustangproject (Opensource, Java)  ||
 |  2014-06-25 |   | Core  | Release of final ZUGFeRD 1.0 specification (in german) ||
+|  2014-07-13 |   | Community  | Vadim=Konik published 1st article in the german iX Magazine 8/14 | https://www.heise.de/ix/heft/Fakturierungsautomat-2268413.html |
 |  2014-09-11 |   | Community  | 1st annual FeRD conference in Berlin  ||
 |  2014-09-29 |   | Core  | Release of ZUGFeRD 1.0.1 specification|more precisely: Corrigendum to 1.0|
 |  2014-12-07 |   | Adoption  | Mustangproject 1.1  ||
@@ -36,13 +37,14 @@ License of this document: Public domain
 |  2017-05-10 |   | Competition  | Release of XRechnung 1.0 |(Spezifikation)[https://www.xoev.de/die_standards/xrechnung/xrechnung_versionen/xrechnung_version_1_0-14771]|
 |  2017-05-11 |   | Adoption  | Mustangproject 1.4 ||
 |  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  | http://www.akretion.com/blog/akretion-publishes-opensource-factur-x-python-lib |
-|  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|https://invoice.fans/en/2017/07/zugferd-2-0-factur-x-published-for-public-review/|
+|  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|http://www.ferd-net.de/aktuelles/meldungen/kommentierung-zugferd-2.0.html|
 |  2017-09-06 | 2017-11-27  | Adoption  | Announcement "E-Rechnungsverordnung" |  (https://www.bmi.bund.de/SharedDocs/Downloads/DE/Gesetzestexte/e-rechnungs-verordnung.pdf) |
 |  2017-10-13 | 2017-11-27  | Adoption  | Change "E-Rechnungsverordnung" act Bundesgesetzblatt 68/2017 |  |
 | 2017-11-27  | 2018-11-27  | Adoption  | E-Rechnungsverordnung Phase 1: electronic  invoices to be accepted by german authorities |  |
 |  2017-11-29 |   | Adoption  | 308 officially listed "supporters" |http://www.ferd-net.de/zugferd/unterstuetzerliste/index.html|
 | 2017-11-30 |   | Adoption  | Mustangproject 1.5 ||
 | 2018-11-27  |   | Adoption  | E-Rechnungsverordnung Phase 2: paper and non-hybrid PDF invoices to be rejected by german authorities |  |
+|  2018-03-22 |   | Community  | Jochen=Mustangproject published the 2nd article in the german iX Magazine 4/18 | https://www.heise.de/select/ix/2018/4/1522358420293107 |
 |  ? |   | Core  | Release of ZUGFeRD 1.0 Release Candidate specification (in german) ||
 |  ? | ?  | International  | First meeting with FNFE ||
 |  ? | ?  | Community  | Roadshow ||
