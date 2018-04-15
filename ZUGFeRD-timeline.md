@@ -36,13 +36,17 @@ License of this document: Public domain
 | 2017-04-04 | | Adoption | Change of E-Rechnungsverordnung act in Bundesgesetzblatt 19/2017| https://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s0770.pdf%27%5D__1516912634862 |
 |  2017-05-10 |   | Competition  | Release of XRechnung 1.0 |(Spezifikation)[https://www.xoev.de/die_standards/xrechnung/xrechnung_versionen/xrechnung_version_1_0-14771]|
 |  2017-05-11 |   | Adoption  | Mustangproject 1.4 ||
+| 2017-06-30 |   | Core  | FNFE Publishes Factur-X Beta 1 ||
 |  2017-07-28 |   | Adoption  | 1st release of factur-x (Opensource, Python)  | http://www.akretion.com/blog/akretion-publishes-opensource-factur-x-python-lib |
 |  ? | 2017-08-25  | Core | Public review of ZUGFeRD 2.0,Part 1 (EN16931)|http://www.ferd-net.de/aktuelles/meldungen/kommentierung-zugferd-2.0.html|
 |  2017-09-06 | 2017-11-27  | Adoption  | Announcement "E-Rechnungsverordnung" |  (https://www.bmi.bund.de/SharedDocs/Downloads/DE/Gesetzestexte/e-rechnungs-verordnung.pdf) |
+|  2017-09-13 |   | Core | Adoption of EN16931 profile of Public review of ZUGFeRD 2.0,Part 1 |  (http://www.ferd-net.de/aktuelles/meldungen/verabschiedung-zugferd-2.0_profil-en16931.html) |
+| 2017-09-30 |   | Core  | FNFE Publishes Factur-X Beta 2 ||
 |  2017-10-13 | 2017-11-27  | Adoption  | Change "E-Rechnungsverordnung" act Bundesgesetzblatt 68/2017 |  |
 | 2017-11-27  | 2018-11-27  | Adoption  | E-Rechnungsverordnung Phase 1: electronic  invoices to be accepted by german authorities |  |
 |  2017-11-29 |   | Adoption  | 308 officially listed "supporters" |http://www.ferd-net.de/zugferd/unterstuetzerliste/index.html|
 | 2017-11-30 |   | Adoption  | Mustangproject 1.5 ||
+| 2017-12-31 |   | Core  | FNFE Publishes Factur-X 1.0 ||
 | 2018-11-27  |   | Adoption  | E-Rechnungsverordnung Phase 2: paper and non-hybrid PDF invoices to be rejected by german authorities |  |
 |  2018-01-11 |   | Community  | 4th annual FeRD conference in Berlin  |http://www.ferd-net.de/ressourcen/veroeffentlichungen/praesentationen-der-4.-ferd-konferenz.html und https://www.youtube.com/watch?v=xJ0ngW5QP6o&feature=youtu.be |
 |  2018-03-22 |   | Community  | Jochen=Mustangproject published the 2nd article in the german iX Magazine 4/18 | https://www.heise.de/select/ix/2018/4/1522358420293107 |
