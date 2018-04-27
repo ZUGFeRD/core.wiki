@@ -25,7 +25,9 @@ License of this document: Public domain
 |  2014-12-07 |   | Adoption  | Mustangproject 1.1  ||
 |  2015-01-19 |   | Core  | Release of ZUGFeRD 1.0 specification (in english) ||
 |  2015-05-21 | 2015-05-22  | Community  | 1st developer days  ||
-|  2015-11-05 | 2015-11-05  | Community  | 3rd? Developer days  ||
+|  2015-05-21 | 2015-09  | Community  | 2nd developer days  ||
+|  2015-11-01 | 2015-11-01  | Community  | Launch of zugferd-community.net  ||
+|  2015-11-05 | 2015-11-05  | Community  | 3rd Developer days  ||
 |  2015-12-02 |   | Community  | ZUGFeRD is awarded OSBAR at the Open! conference in Stuttgart ||
 |  2016-06-20 |   | Adoption  | 199 officially listed "supporters" |http://www.ferd-net.de/zugferd/unterstuetzerliste/index.html|
 |  2016-11-24 | 2016-11-25  | Community  | Developer days  ||
@@ -33,6 +35,7 @@ License of this document: Public domain
 |  2016-03-15 |   | Adoption  | Mustangproject 1.3 ||
 |  2016-03 |   | Adoption  | List of supporters is counting 160 supporters from 7 countries ||
 |  2016-09-08 |   | Community  | 3rd annual FeRD conference in Berlin  ||
+|  2017-01-01 |   | Community  | Launch of the ZUGFeRD "User Group"  ||
 | 2017-04-04 | | Adoption | Change of E-Rechnungsverordnung act in Bundesgesetzblatt 19/2017| https://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s0770.pdf%27%5D__1516912634862 |
 |  2017-05-10 |   | Competition  | Release of XRechnung 1.0 |(Spezifikation)[https://www.xoev.de/die_standards/xrechnung/xrechnung_versionen/xrechnung_version_1_0-14771]|
 |  2017-05-11 |   | Adoption  | Mustangproject 1.4 ||
