@@ -49,7 +49,8 @@ License of this document: Public domain
 | 2017-12-31 |   | Core  | FNFE Publishes Factur-X 1.0 ||
 | 2018-11-27  |   | Adoption  | E-Rechnungsverordnung Phase 2: paper and non-hybrid PDF invoices to be rejected by german authorities |  |
 |  2018-01-11 |   | Community  | 4th annual FeRD conference in Berlin  |http://www.ferd-net.de/ressourcen/veroeffentlichungen/praesentationen-der-4.-ferd-konferenz.html und https://www.youtube.com/watch?v=xJ0ngW5QP6o&feature=youtu.be |
-|  2018-03-22 |   | Community  | Jochen=Mustangproject published the 2nd article in the german iX Magazine 4/18 | https://www.heise.de/select/ix/2018/4/1522358420293107 |
+|  2018-03-22 |   | Community  | Mustangproject published the 2nd article in the german iX Magazine 4/18 | https://www.heise.de/select/ix/2018/4/1522358420293107 |
+|  2018-04-26 | 2018-04-27  | Community  | 6th ZUGFeRD Developer Days in Bielefeld  | |
 |  ? |   | Core  | Release of ZUGFeRD 1.0 Release Candidate specification (in german) ||
 |  ? | ?  | International  | First meeting with FNFE ||
 |  ? | ?  | Community  | Roadshow ||
