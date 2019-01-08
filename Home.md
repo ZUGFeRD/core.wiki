@@ -5,3 +5,6 @@ FAQ:
  * may not be encrypted
  * may be on EF child nodes
  * may be compressed
+ * Other projects: 
+   * Zaumzeug http://to-works.de/wp/zaumzeug-c-zugferd-beispiel-implementierung-updated/, 
+   * https://github.com/Pyrexx/zugferd-php
